@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Weather App</title>
+  <desc id="desc">Weather app UI with city search and current temperature details.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g opacity="0.9">
+    <circle cx="128" cy="92" r="38" fill="url(#sun)"/>
+    <circle cx="560" cy="72" r="22" fill="#f8fafc" opacity="0.6"/>
+    <circle cx="598" cy="102" r="12" fill="#f8fafc" opacity="0.45"/>
+  </g>
+  <rect x="214" y="54" width="372" height="392" rx="24" fill="#ffffff" opacity="0.94"/>
+  <text x="400" y="106" text-anchor="middle" fill="#0f172a" font-family="Arial, sans-serif" font-size="32" font-weight="700">Weather App</text>
+  <rect x="252" y="128" width="236" height="44" rx="10" fill="#f8fafc" stroke="#dbe3ef"/>
+  <rect x="500" y="128" width="48" height="44" rx="10" fill="#2563eb"/>
+  <path d="M520 144h10M525 139v10" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(252,192)">
+    <rect width="296" height="226" rx="16" fill="#f8fafc" stroke="#dbe3ef"/>
+    <text x="148" y="34" text-anchor="middle" fill="#1e3a8a" font-family="Arial, sans-serif" font-size="18" font-weight="700">Jaipur, India</text>
+    <g transform="translate(112,48)">
+      <circle cx="36" cy="30" r="24" fill="#fcd34d"/>
+      <g fill="#e2e8f0">
+        <ellipse cx="16" cy="32" rx="16" ry="10"/>
+        <ellipse cx="33" cy="28" rx="18" ry="12"/>
+        <ellipse cx="52" cy="33" rx="15" ry="10"/>
+      </g>
+    </g>
+    <text x="148" y="126" text-anchor="middle" fill="#0f172a" font-family="Arial, sans-serif" font-size="42" font-weight="700">29 C</text>
+    <rect x="34" y="146" width="228" height="14" rx="7" fill="#dbeafe"/>
+    <text x="44" y="157" fill="#334155" font-family="Arial, sans-serif" font-size="12" font-weight="700">Humidity</text>
+    <text x="230" y="157" fill="#334155" font-family="Arial, sans-serif" font-size="12" font-weight="700">62%</text>
+    <rect x="34" y="170" width="228" height="14" rx="7" fill="#dbeafe"/>
+    <text x="44" y="181" fill="#334155" font-family="Arial, sans-serif" font-size="12" font-weight="700">Wind</text>
+    <text x="230" y="181" fill="#334155" font-family="Arial, sans-serif" font-size="12" font-weight="700">14 kph</text>
+    <rect x="34" y="194" width="228" height="14" rx="7" fill="#dbeafe"/>
+    <text x="44" y="205" fill="#334155" font-family="Arial, sans-serif" font-size="12" font-weight="700">Condition</text>
+    <text x="198" y="205" fill="#334155" font-family="Arial, sans-serif" font-size="12" font-weight="700">Partly Cloudy</text>
+  </g>
+</svg>
