@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Trading Platform UI</title>
+  <desc id="desc">A modern dark trading dashboard interface with charts, panels, and market bars.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g opacity="0.2" stroke="#93c5fd">
+    <path d="M40 90h720M40 150h720M40 210h720M40 270h720M40 330h720M40 390h720"/>
+    <path d="M80 70v360M180 70v360M280 70v360M380 70v360M480 70v360M580 70v360M680 70v360"/>
+  </g>
+  <rect x="44" y="42" width="712" height="40" rx="12" fill="#0b1222" opacity="0.8"/>
+  <rect x="64" y="56" width="110" height="12" rx="6" fill="#38bdf8"/>
+  <rect x="188" y="56" width="84" height="12" rx="6" fill="#1f2937"/>
+  <rect x="284" y="56" width="84" height="12" rx="6" fill="#1f2937"/>
+  <rect x="380" y="56" width="84" height="12" rx="6" fill="#1f2937"/>
+  <rect x="596" y="54" width="140" height="16" rx="8" fill="#22d3ee" opacity="0.3"/>
+  <g>
+    <rect x="60" y="110" width="500" height="290" rx="14" fill="#0b1222" opacity="0.84"/>
+    <path d="M90 338 L140 290 L185 306 L230 234 L270 248 L325 170 L375 198 L430 146 L485 178 L530 132"
+      fill="none" stroke="url(#line)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#10b981">
+      <rect x="98" y="250" width="14" height="74" rx="4"/>
+      <rect x="170" y="210" width="14" height="114" rx="4"/>
+      <rect x="242" y="184" width="14" height="140" rx="4"/>
+      <rect x="314" y="156" width="14" height="168" rx="4"/>
+      <rect x="386" y="130" width="14" height="194" rx="4"/>
+      <rect x="458" y="100" width="14" height="224" rx="4"/>
+    </g>
+  </g>
+  <g>
+    <rect x="578" y="110" width="166" height="138" rx="14" fill="#0b1222" opacity="0.84"/>
+    <text x="596" y="142" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="16" font-weight="700">Market Summary</text>
+    <rect x="596" y="156" width="130" height="12" rx="6" fill="#334155"/>
+    <rect x="596" y="178" width="98" height="10" rx="5" fill="#10b981"/>
+    <rect x="596" y="198" width="112" height="10" rx="5" fill="#22d3ee"/>
+    <rect x="596" y="218" width="88" height="10" rx="5" fill="#f59e0b"/>
+  </g>
+  <g>
+    <rect x="578" y="262" width="166" height="138" rx="14" fill="#0b1222" opacity="0.84"/>
+    <text x="596" y="294" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="16" font-weight="700">Orders</text>
+    <rect x="596" y="306" width="130" height="10" rx="5" fill="#334155"/>
+    <rect x="596" y="326" width="130" height="10" rx="5" fill="#334155"/>
+    <rect x="596" y="346" width="130" height="10" rx="5" fill="#334155"/>
+    <rect x="596" y="368" width="78" height="16" rx="8" fill="#2563eb"/>
+  </g>
+</svg>
